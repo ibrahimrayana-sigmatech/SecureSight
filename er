@@ -1,0 +1,35 @@
+[90m= [39m[34;4mApp\Models\User[39;24m {#7500
+    [34mid[39m: "[32m1[39m",
+    [34mname[39m: "[32mAKSecure Security[39m",
+    [34memail[39m: "[32maziz.kahloul@esprit.tn[39m",
+    [34memail_verified_at[39m: [36mnull[39m,
+    #[33mpassword[39m: "[32m$argon2id$v=19$m=1024,t=2,p=2$TUhCbmNqTTlhWFBxZGRYSw$QO0dxQE5UBMUaO7AW9lJG/Pv06WSmJEtPIDPLLyl9os[39m",
+    #[33mremember_token[39m: [36mnull[39m,
+    [34mcurrent_team_id[39m: [36mnull[39m,
+    [34mprofile_photo_path[39m: [36mnull[39m,
+    [34mcreated_at[39m: [36mnull[39m,
+    [34mupdated_at[39m: "[32m2024-10-03 01:03:51[39m",
+    #[33mtwo_factor_secret[39m: "[32meyJpdiI6IjlwaWpGWjgwaGtYSldBeEs1SDh5eXc9PSIsInZhbHVlIjoicmdVcE5BeVlZcTFOdi9xL1E4bENMcmI2Zys3RXo2cFc0RkRObHR3cmJzUT0iLCJtYWMiOiJmYThlMzA5NDkyMDQ3ZTJhZDllYzhhNGE4OTMwNWRkZjlkNzVkZWUzZWJkNjQ2YmU2MjNiZTk4MWFkODFmOWM1IiwidGFnIjoiIn0=[39m",
+    #[33mtwo_factor_recovery_codes[39m: "[32meyJpdiI6Ik5pOExDUDJWUVRXNFJQdVNMZjdmakE9PSIsInZhbHVlIjoibDk3SkkxNmd0eW03cGpDWU1QbW5JMGp5WmducGh0dDE0T2hmSVNDdHNoS2cweElHc21MSy9oTHpqRWpXbURhNm42alpQQWFYT3NTbWxzSWtMYUIzbi9kTVZBYmRlcEh1ejF2N213UTQ1UUptZFRNSXFXc0o4MCswOUtlMVJoOFZmaUtZY0JTNnZFcVZYSERjZ1BHNmQ3bWwwVnJ4dC9PZDlMYUkxTVI1RXVUcnhIb1ptdGdvQ2NEem45ZXN0VlJwdkFaMlVoLzJ1YzB3MnZhdHNwZWlIdFErRktUMHU4a3ZqSWp2UVBTc1hHaXZRbjFMN1ErdXlxVS96amZNbFJqSXoyZzQ1Y09YNE9aQXgyODNkWW8wS3c9PSIsIm1hYyI6ImY0OTZiMzg2N2YwNDQ3NmRiYjYzMmVjMmFhZDE0NGQ3Zjg2ZjRlNjdmNjkxMmY3OGUwOWM1MzM2NzYyM2ZjMjEiLCJ0YWciOiIifQ==[39m",
+    [34mpermissions[39m: [34;4mIlluminate\Database\Eloquent\Collection[39;24m {#7499
+      [34mall[39m: [],
+    },
+    [34mroles[39m: [34;4mIlluminate\Database\Eloquent\Collection[39;24m {#7516
+      [34mall[39m: [
+        [34;4mSpatie\Permission\Models\Role[39;24m {#7517
+          [34mid[39m: "[32m1[39m",
+          [34mname[39m: "[32mroot[39m",
+          [34mguard_name[39m: "[32mweb[39m",
+          [34mcreated_at[39m: "[32m2024-09-30 14:02:47[39m",
+          [34mupdated_at[39m: "[32m2024-09-30 14:02:47[39m",
+          [34mpivot[39m: [34;4mIlluminate\Database\Eloquent\Relations\MorphPivot[39;24m {#7520
+            [34mmodel_id[39m: "[32m1[39m",
+            [34mrole_id[39m: "[32m1[39m",
+            [34mmodel_type[39m: "[32mApp\Models\User[39m",
+          },
+        },
+      ],
+    },
+    +[1mprofile_photo_url[22m: "[32mhttps://ui-avatars.com/api/?name=A+S&color=7F9CF5&background=EBF4FF[39m",
+  }
+
